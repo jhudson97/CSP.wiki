@@ -1,5 +1,3 @@
-# Customer Supplier Portal (CSP)
-
 # Intro
 The purpose of this wiki is to outline the processes, logic, and functionalities of CSP.
 
