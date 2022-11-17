@@ -1,8 +1,9 @@
 # Logging in to CSP
 
 1. Open an internet browser and go to https://stage.portalv2.platform.dptsprotrans.com. (update address)
-2. Enter your username and password
-3. Click sign in
+2. Enter your username
+3. Enter your password
+4. Click sign in
 
 # Home Page
 (update when rate shop & heat map in)
