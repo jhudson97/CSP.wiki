@@ -23,4 +23,8 @@ The Customer Supplier Portal is a web-base Transportation Management System that
 
 # Resources
 
-
+[Links](Links) <br />
+[FAQ](FAQ) <br />
+[Training and Video Materials](Training-and-Video-Materials) <br />
+[Index](Index) <br />
+ETC.
