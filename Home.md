@@ -13,13 +13,13 @@ The Customer Supplier Portal is a web-base Transportation Management System that
 
 # Areas
 
-> Create Order
-> Scheduled Pickups
-> In Transit
-> Scheduled Deliveries
-> Expedites
-> Rate Shop
-> Heat Map
+Create Order<br/>
+Scheduled Pickups
+In Transit
+Scheduled Deliveries
+Expedites
+Rate Shop
+Heat Map
 
 # Resources
 
