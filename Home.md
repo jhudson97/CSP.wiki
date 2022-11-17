@@ -1,13 +1,13 @@
 # Customer Supplier Portal (CSP) Wiki
 
-## Intro
+# Intro
 The purpose of this wiki is to outline the processes, logic, and functionalities of Optimiz.
 
 https://preprod.portalv2.platform.dptsprotrans.com/ (put actual link here when complete)
 
 ***
 
-## About CSP
+# About CSP
 
 The Customer Supplier Portal is a web-base Transportation Management System that will allow user to check the status of their shipments, create orders, print shipping documents, etc. 
 
