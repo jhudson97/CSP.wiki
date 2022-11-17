@@ -8,9 +8,6 @@
 ![image](https://user-images.githubusercontent.com/110191568/202473634-96f41662-e295-4cb4-8c89-a260f0360934.png)
 
 
-***
-
-
 # Home Page
 (update when rate shop & heat map in)
 ![image](https://user-images.githubusercontent.com/110191568/202472878-96db2aef-9735-46b9-858b-abcec034556c.png)
