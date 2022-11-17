@@ -7,7 +7,7 @@ https://preprod.portalv2.platform.dptsprotrans.com/ (put actual link here when c
 
 # About CSP
 
-The Customer Supplier Portal is a web-base Transportation Management System that will allow user to check the status of their shipments, create orders, print shipping documents, etc. 
+The Customer Supplier Portal is a web-base Transportation Management System that allows users to check the status of their shipments, create orders, print shipping documents, etc. 
 
 # Areas
 
