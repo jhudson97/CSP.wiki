@@ -1,4 +1,4 @@
-This is meant as a beginner's guide (whether internal or external to protrans) on the basic functionalities in CSP.  See the <i>onboard document here</i> for a different version of this info.
+This is meant as a beginner's guide (whether internal or external to protrans) on the basic functionalities in CSP.  See the <i>onboard document here</i> for a different version of this info. <br></br>
 
 ## Logging in to CSP
 
