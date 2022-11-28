@@ -1,5 +1,5 @@
-This is meant as a beginner's guide (whether internal or external to protrans) on the basic functionalities in CSP.  See the <i>onboard document here</i> for a different version of this info. <br></br>
-[Customer Supplier Portal Job Aid (1).pdf](https://github.com/jhudson97/CSP/files/10105324/Customer.Supplier.Portal.Job.Aid.1.pdf)
+This is meant as a beginner's guide (whether internal or external to protrans) on the basic functionalities in CSP.  Click 
+[here](https://github.com/jhudson97/CSP/files/10105324/Customer.Supplier.Portal.Job.Aid.1.pdf) to download a PDF version of this information.
 
 ## Logging in to CSP
 
